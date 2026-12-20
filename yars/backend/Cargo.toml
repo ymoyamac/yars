@@ -6,3 +6,10 @@ rust-version.workspace = true
 publish.workspace = true
 
 [dependencies]
+yars-dcl = { workspace = true }
+sqlx = { workspace = true }
+tokio = { workspace = true }
+uuid = { workspace = true }
+time = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }

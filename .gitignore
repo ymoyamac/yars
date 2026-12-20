@@ -1,0 +1,47 @@
+# ---- Rust ----
+/target/
+**/*.rs.bk
+*.pdb
+
+# ---- Dioxus ----
+/apps/*/dist/
+/apps/*/.dioxus/
+
+# ---- Android (lo que genera dx al empaquetar) ----
+*.apk
+*.aab
+*.idsig
+.gradle/
+local.properties
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Llaves de firma: NUNCA se suben
+*.jks
+*.keystore
+keystore.properties
+
+# ---- Configuración local y secretos ----
+.env
+.env.*
+!.env.example
+
+# ---- SQLite de desarrollo ----
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ---- Editores ----
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# ---- Sistema operativo ----
+.DS_Store
+._*
+Thumbs.db

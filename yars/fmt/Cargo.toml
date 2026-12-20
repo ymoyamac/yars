@@ -6,3 +6,8 @@ rust-version.workspace = true
 publish.workspace = true
 
 [dependencies]
+yars-dcl = { workspace = true }
+uuid = { workspace = true }
+time = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
