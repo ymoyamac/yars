@@ -1,0 +1,7 @@
+[application]
+name = "yars"
+asset_dir = "assets"
+
+[bundle]
+identifier = "com.waremx.yars"
+publisher = "YaRs"
