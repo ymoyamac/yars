@@ -1,13 +1,5 @@
-use dioxus::prelude::*;
+mod app;
 
 fn main() {
-    dioxus::launch(App);
+    dioxus::launch(app::App);
 }
-
-#[component]
-fn App() -> Element {
-    rsx! {
-        h1 { "YaRs" }
-    }
-}
-
