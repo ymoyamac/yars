@@ -6075,6 +6075,7 @@ dependencies = [
  "thiserror 2.0.21",
  "time",
  "uuid",
+ "yars-shared",
 ]
 
 [[package]]
@@ -6113,6 +6114,13 @@ dependencies = [
  "tracing",
  "uuid",
  "yars-dcl",
+]
+
+[[package]]
+name = "yars-shared"
+version = "0.1.0"
+dependencies = [
+ "time",
 ]
 
 [[package]]
